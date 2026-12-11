@@ -1,5 +1,5 @@
 ## 6.0.2
-  - [DOC] Fix the `proxy` hash examples to use valid Logstash config syntax [#148](https://github.com/logstash-plugins/logstash-output-http/issues/148)
+  - [DOC] Fix the `proxy` hash examples to use valid Logstash config syntax [#169](https://github.com/logstash-plugins/logstash-output-http/pull/169)
 
 ## 6.0.1
   - [DOC] Clarify that `ssl_certificate_authorities` takes at-most-one value [#150](https://github.com/logstash-plugins/logstash-output-http/pull/150)
